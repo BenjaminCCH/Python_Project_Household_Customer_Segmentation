@@ -69,36 +69,55 @@ This project integrates these datasets to develop household-level customer profi
 
 - **Customer Segmentation and Profiling:** Interpreted demographic, RFM, behavioural and product preference characteristics to identify distinct household segments and potential marketing opportunities.
 
----
 
-## 📈 Analysis Overview
 
-1. **Data Merging and Integration**
+## 📊 Analysis Overview
 
-   Integrated eight datasets containing transaction, demographic, product, promotional campaign and coupon redemption information to create a comprehensive household-level transaction dataset.
+Among the 35 clustering models evaluated, Model 1 and Model 7 were selected based on clustering validation metrics (Silhouette Score, Davies–Bouldin Index and Calinski–Harabasz Index), cluster distribution, number of clusters and business interpretability. Model 1 used Recency, Frequency and Monetary (RFM) variables to group households based on purchasing behaviour, while Model 7 used demographic variables, including age, income, household size and number of children. The resulting clusters were further profiled using additional variables to explore differences in household characteristics and purchasing patterns.
 
-2. **Data Preprocessing and Feature Engineering**
+### 1. RFM-Based Customer Segmentation (Model 1)
 
-   Cleaned and transformed transactional data, engineered new variables and aggregated approximately 2.5 million transactions into household-level customer profiles. Applied ordinal encoding, CLR transformation, Yeo-Johnson transformation and RobustScaler to prepare the data for clustering.
+Applied K-Means clustering to Recency, Frequency and Monetary (RFM) variables to identify four household customer segments based on purchasing engagement and spending behaviour.
 
-3. **Clustering Model Development and Evaluation**
+![Figure 4-9. t-SNE visualisation of RFM-based customer segmentation](images/figure_1.png)
 
-   Developed and evaluated 35 clustering models using different algorithms and combinations of RFM, demographic, behavioural and product preference variables. Compared clustering performance using internal validation metrics, cluster distributions and interpretability to identify the most suitable models.
+*Figure 1. t-SNE visualisation of RFM-based customer segmentation.*
 
-4. **Model Comparison and Dimensionality Reduction**
+The model identified four distinct customer segments:
 
-   Compared the selected models against alternative combinations of variables and advanced clustering algorithms, including GMM and SOM. Applied PCA to examine its impact on clustering performance and used PCA and t-SNE visualisations to assess cluster separation.
+| Customer Segment | Cluster Characteristics |
+|---|---|
+| **Loyal** | Most recently active customers with the highest purchase frequency and spending. |
+| **Mid-Loyal (Mid-Value)** | Moderately engaged customers with relatively higher spending. |
+| **Mid-Loyal (Low-Value)** | Moderately engaged customers with lower spending. |
+| **Non-Loyal** | Least recently active customers with the lowest purchase frequency and spending. |
 
-5. **Customer Cluster Profiling and Interpretation**
+Further cluster profiling using behavioural and product preference variables revealed additional differences in purchasing patterns. For example, non-loyal customers tended to shop more frequently in the afternoon and evening, showed limited coupon usage and had a higher preference for meat products.
 
-   Conducted detailed cluster profile analyses for the two selected K-Means models to understand differences in purchasing behaviour, customer demographics, promotional engagement and product preferences. Identified potential marketing strategies for different household customer segments.
+### 2. Demographic-Based Customer Segmentation (Model 7)
 
----
+Applied K-Means clustering to demographic variables, including age group, income group, household size and children count, to identify four household customer segments based on demographic characteristics.
+
+![Figure 4-13. t-SNE visualisation of demographic-based customer segmentation](images/figure_2.png)
+
+*Figure 2. t-SNE visualisation of demographic-based customer segmentation.*
+
+The model identified four distinct household customer segments:
+
+| Customer Segment | Cluster Characteristics |
+|---|---|
+| **Middle-Aged Couple (Middle Income)** | Aged 45–54, earning $50–74K, with two household members and no children. |
+| **Young Couple (Low Income)** | Aged 25–34, earning $35–49K, with two household members and no children. |
+| **Middle-Aged Large Family (Middle Income)** | Aged 35–44, earning $50–74K, with five or more household members and three or more children. |
+| **Senior Couple (Low Income)** | Aged 65+, earning $35–49K, with two household members and no children. |
+
+Further cluster profiling using RFM, behavioural and product preference variables revealed differences in purchasing patterns across demographic segments. For example, young couples tended to shop more frequently in the evening and at night, showed limited coupon usage and had a higher preference for general grocery and health and personal care products.
+
+
+
 
 ## 🎯 Conclusion
 
-The analysis evaluated 35 clustering models and identified K-Means RFM Model 1 and K-Means Demographic Model 7 as the most suitable models for household customer segmentation. Both models produced four distinct and interpretable customer segments, providing complementary insights into household purchasing behaviour and demographic characteristics.
+This project identified distinct household customer segments using unsupervised machine learning. Among the 35 clustering models evaluated, Model 1 (RFM-based segmentation) and Model 7 (demographic-based segmentation) were selected based on clustering validation metrics, cluster distribution and business interpretability. The two models provided complementary insights into customer purchasing behaviour, spending patterns and demographic characteristics.
 
-The RFM model identified four customer types: Mid-Loyal, Mid-Value; Loyal; Mid-Loyal, Low-Value; and Non-Loyal customers. Meanwhile, the demographic model identified Middle-Aged Couples, Young Couples, Middle-Aged Large Families and Senior Couples with different income levels.
-
-Overall, the findings demonstrate that customer segmentation based on purchasing behaviour and demographic characteristics can provide valuable insights into household shopping patterns and promotional engagement. These insights can support more targeted marketing campaigns, personalised promotions and customer retention strategies.
+From a business perspective, these models could support targeted marketing strategies, such as loyalty programmes for high-value customers, promotional incentives for less engaged customers and personalised product recommendations based on demographic profiles. By regularly updating customer profiles with new transaction data, businesses could monitor changes in purchasing behaviour and refine their marketing strategies to improve customer engagement and retention.
