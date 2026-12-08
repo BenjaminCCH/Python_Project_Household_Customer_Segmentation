@@ -11,7 +11,7 @@ Using the Dunnhumby Complete Journey dataset, approximately 2.5 million transact
 A range of clustering algorithms was evaluated across different variable groups to identify meaningful customer segments. The analysis focused on identifying distinct household characteristics and purchasing patterns that could support targeted marketing strategies and customer relationship management.
 ### 📥 Report Files
 
-The final analytical report is available to view here: [**Household Customer Segmentation (PDF)**](./report/Household%20Customer%20Segmentation%20-%20Final%20Report.pdf).
+The final analytical report is available to view here: [**Household Customer Segmentation (PDF)**](./Household%20Customer%20Segmentation%20-%20Final%20Report.pdf).
 
 The four Jupyter notebooks covering data merging, preprocessing and clustering analysis are available in the [**scripts folder**](./scripts/), together with the original datasets in the [**raw datasets folder**](./raw_datasets/).
 
