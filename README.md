@@ -13,7 +13,7 @@ A range of clustering algorithms was evaluated across different variable groups 
 
 The final analytical report is available to view here: [**Household Customer Segmentation (PDF)**](./report/Household%20Customer%20Segmentation%20-%20Final%20Report.pdf).
 
-The four Jupyter notebooks covering data merging, preprocessing and clustering analysis are available in the [**scripts folder**](./script/), together with the original datasets in the [**raw datasets folder**](./raw%20datasets/).
+The four Jupyter notebooks covering data merging, preprocessing and clustering analysis are available in the [**scripts folder**](./scripts/), together with the original datasets in the [**raw datasets folder**](./raw_datasets/).
 
 ### 🚀 Steps to Run the Project
 
@@ -28,7 +28,7 @@ The four Jupyter notebooks covering data merging, preprocessing and clustering a
    - `3. Customer Segmentation (Preprocessing).ipynb`
    - `4. Customer Segmentation (Clustering Algorithms Model 1 - Model 35).ipynb`
 
-**Alternatively**, if you download the preprocessed dataset (`customer_segmentation_after_preprocessing.csv`) from the [**clean dataset folder**](./clean%20dataset/), upload it to Google Drive and update the file path in Notebook 4. You can then skip the first three notebooks and run only **Notebook 4** to perform the clustering analysis.
+**Alternatively**, if you download the preprocessed dataset (`customer_segmentation_after_preprocessing.csv`) from the [**clean dataset folder**](./clean_dataset/), upload it to Google Drive and update the file path in Notebook 4. You can then skip the first three notebooks and run only **Notebook 4** to perform the clustering analysis.
 
 ### 🧰 Tools
 
